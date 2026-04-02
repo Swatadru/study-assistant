@@ -1,0 +1,80 @@
+Introduction to Computer Science - Sample Notes
+================================================
+
+Chapter 1: Fundamentals of Computing
+
+A computer is an electronic device that processes data according to a set of instructions called a program. The computer consists of hardware and software components that work together to perform computations.
+
+Hardware refers to the physical components of a computer system, including the Central Processing Unit (CPU), memory (RAM), storage devices, and input/output peripherals. The CPU is the brain of the computer; it executes instructions and performs arithmetic and logical operations.
+
+Software is a collection of programs and data that instructs the hardware on what to do. Software is broadly classified into system software and application software. System software includes the operating system, which manages hardware resources and provides services for application programs.
+
+Chapter 2: Data Structures
+
+A data structure is a method of organising and storing data in a computer so that it can be accessed and modified efficiently. Common data structures include arrays, linked lists, stacks, queues, trees, and graphs.
+
+An array is a collection of elements of the same data type stored in contiguous memory locations. Arrays provide O(1) access time for elements using an index.
+
+A linked list is a linear data structure where elements are stored in nodes, and each node contains a data field and a reference to the next node. Linked lists allow efficient insertion and deletion at any position.
+
+A stack is an abstract data type that follows the Last In First Out (LIFO) principle. The main operations on a stack are push (insert an element), pop (remove the top element), and peek (view the top element without removing it).
+
+A queue is an abstract data type that follows the First In First Out (FIFO) principle. Elements are inserted at the rear (enqueue) and removed from the front (dequeue).
+
+Chapter 3: Algorithms
+
+An algorithm is a step-by-step procedure or formula for solving a problem. Algorithms are characterised by their correctness, efficiency, and clarity.
+
+The time complexity of an algorithm refers to the amount of time it takes to run as a function of the input size. Big-O notation is used to describe the upper bound of an algorithm's time complexity. For example, O(n) represents linear time complexity and O(n^2) represents quadratic time complexity.
+
+Sorting algorithms arrange elements in a specific order. Common sorting algorithms include Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, and Quick Sort.
+
+Bubble Sort is a simple sorting algorithm that repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the wrong order. Its average and worst-case time complexity is O(n^2).
+
+Binary Search is an efficient algorithm for finding an element in a sorted array. It works by repeatedly dividing the search interval in half. Binary search has a time complexity of O(log n).
+
+Chapter 4: Object-Oriented Programming
+
+Object-Oriented Programming (OOP) is a programming paradigm based on the concept of objects, which can contain data and code. The four main principles of OOP are encapsulation, inheritance, polymorphism, and abstraction.
+
+Encapsulation is the bundling of data and the methods that operate on that data within a single unit called a class. It restricts direct access to some of an object's components and is used to prevent unintended interference of data.
+
+Inheritance is a mechanism in which one class (child class) acquires the properties and behaviors of another class (parent class). It promotes code reuse and establishes a hierarchical relationship between classes.
+
+Polymorphism allows objects of different classes to be treated as objects of a common parent class. It enables a single interface to represent different underlying forms (data types).
+
+Abstraction refers to the concept of hiding complex implementation details and exposing only the necessary features of an object. Abstract classes and interfaces are used to achieve abstraction in OOP.
+
+Chapter 5: Database Management Systems
+
+A Database Management System (DBMS) is software that enables users to define, create, maintain, and control access to a database. Important examples include MySQL, PostgreSQL, Oracle, and SQLite.
+
+The Structured Query Language (SQL) is a standard language for managing relational databases. SQL is used to perform operations such as querying data, inserting records, updating records, and deleting records.
+
+Normalisation is the process of organising a relational database to reduce data redundancy and improve data integrity. The normal forms include First Normal Form (1NF), Second Normal Form (2NF), and Third Normal Form (3NF).
+
+A primary key is a unique identifier for each record in a table. A foreign key is a field in one table that refers to the primary key in another table, establishing a link between the two tables.
+
+Chapter 6: Operating Systems
+
+An operating system (OS) is system software that manages computer hardware, software resources, and provides common services for computer programs. Key functions include process management, memory management, file system management, and device management.
+
+A process is an instance of a program in execution. The OS is responsible for process scheduling, which determines the order in which processes are executed by the CPU. Common scheduling algorithms include First Come First Serve (FCFS), Shortest Job First (SJF), and Round Robin scheduling.
+
+Virtual memory is a memory management technique that gives an application the impression it has more memory than is physically available. It uses disk space to extend RAM, allowing the system to run larger programs or more programs simultaneously.
+
+Deadlock is a situation where two or more processes are unable to proceed because each is waiting for the other to release a resource. The four necessary conditions for deadlock are mutual exclusion, hold and wait, no preemption, and circular wait.
+
+Chapter 7: Computer Networks
+
+A computer network is a collection of interconnected devices that communicate and share resources. Networks are classified by their geographic scope: Local Area Network (LAN), Wide Area Network (WAN), and Metropolitan Area Network (MAN).
+
+The OSI (Open Systems Interconnection) model is a conceptual framework used to understand how different network protocols interact. It consists of seven layers: Physical, Data Link, Network, Transport, Session, Presentation, and Application.
+
+The TCP/IP model is the foundational protocol suite for internet communication. TCP (Transmission Control Protocol) provides reliable, ordered, and error-checked delivery of data. IP (Internet Protocol) is responsible for addressing and routing packets.
+
+An IP address is a unique numerical label assigned to each device connected to a network. IPv4 uses 32-bit addresses and IPv6 uses 128-bit addresses to accommodate the growing number of internet-connected devices.
+
+Important: The domain name system (DNS) is a hierarchical naming system that translates human-readable domain names into IP addresses. DNS is a critical component of internet infrastructure.
+
+Key concept: Encryption is the process of encoding information so that only authorised parties can access it. HTTPS uses SSL/TLS encryption to secure data transmitted between web browsers and servers.

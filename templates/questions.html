@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}Generate Questions – AI Study Assistant{% endblock %}
+{% block nav_questions %}active{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h1>📝 Exam Question Generator</h1>
+  <p>Auto-generate exam-ready questions from your uploaded notes.</p>
+</div>
+
+<div class="card" style="text-align:center;">
+  <p style="margin-bottom:1.25rem;">Click the button below to generate 2-mark, 5-mark, and 10-mark questions from all
+    your uploaded notes.</p>
+  <button id="gen-btn" class="btn btn-primary" onclick="generateQuestions()">⚡ Generate Questions</button>
+  <div id="gen-loader" style="display:none;" class="loader-wrap">
+    <div class="loader"></div><span>Analysing notes…</span>
+  </div>
+</div>
+
+<div id="questions-result" style="display:none;">
+  <!-- 2-mark -->
+  <div class="card">
+    <div class="q-section-header">
+      <span class="q-badge badge-2">2 Marks</span>
+      <h2>Short Answer Questions</h2>
+    </div>
+    <ol id="short-questions" class="q-list"></ol>
+  </div>
+  <!-- 5-mark -->
+  <div class="card">
+    <div class="q-section-header">
+      <span class="q-badge badge-5">5 Marks</span>
+      <h2>Medium Answer Questions</h2>
+    </div>
+    <ol id="medium-questions" class="q-list"></ol>
+  </div>
+  <!-- 10-mark -->
+  <div class="card">
+    <div class="q-section-header">
+      <span class="q-badge badge-10">10 Marks</span>
+      <h2>Long Answer Questions</h2>
+    </div>
+    <ol id="long-questions" class="q-list"></ol>
+  </div>
+
+  <div class="card" style="text-align:center;">
+    <button class="btn btn-outline" onclick="printQuestions()">🖨️ Print / Save as PDF</button>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/questions.js"></script>
+{% endblock %}

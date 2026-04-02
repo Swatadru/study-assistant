@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Upload Notes – AI Study Assistant{% endblock %}
+{% block nav_upload %}active{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h1>📤 Upload Notes</h1>
+  <p>Upload your PDF or TXT study files. The system will index them for all features.</p>
+</div>
+
+<!-- Drop zone -->
+<div class="card" id="drop-zone">
+  <div class="upload-area" id="upload-area">
+    <div class="upload-icon">📄</div>
+    <p class="upload-text">Drag &amp; drop your file here, or</p>
+    <label for="file-input" class="btn btn-primary" style="cursor:pointer;">Browse File</label>
+    <input type="file" id="file-input" accept=".pdf,.txt" style="display:none;" />
+    <p class="upload-hint">Supported: PDF, TXT · Max 16 MB</p>
+  </div>
+  <div id="upload-progress" style="display:none;">
+    <div class="progress-bar">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+    <p id="upload-status">Uploading…</p>
+  </div>
+  <div id="upload-result" class="result-box" style="display:none;"></div>
+</div>
+
+<!-- Uploaded files list -->
+<div class="card">
+  <h2>📚 Uploaded Notes</h2>
+  <div id="notes-list">
+    <p>Loading…</p>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/upload.js"></script>
+{% endblock %}

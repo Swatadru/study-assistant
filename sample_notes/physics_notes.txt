@@ -1,0 +1,40 @@
+Physics Notes - Thermodynamics and Mechanics
+============================================
+
+Unit 1: Laws of Motion
+
+Newton's First Law of Motion (Law of Inertia) states that an object at rest stays at rest, and an object in motion stays in motion with the same speed and in the same direction, unless acted upon by an unbalanced external force. Inertia is the tendency of an object to resist changes in its state of motion.
+
+Newton's Second Law of Motion states that the net force acting on an object is equal to the product of its mass and acceleration: F = ma. This means that the acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass.
+
+Newton's Third Law of Motion states that for every action, there is an equal and opposite reaction. When object A exerts a force on object B, object B simultaneously exerts a force equal in magnitude and opposite in direction on object A.
+
+Momentum is defined as the product of an object's mass and velocity: p = mv. The principle of conservation of momentum states that the total momentum of an isolated system remains constant unless acted upon by an external force.
+
+Unit 2: Thermodynamics
+
+Thermodynamics is the branch of physics that deals with the relations between heat, work, temperature, and energy. It is governed by four fundamental laws.
+
+The Zeroth Law of Thermodynamics states that if two thermodynamic systems are each in thermal equilibrium with a third, then they are in thermal equilibrium with each other. This law provides the basis for the measurement of temperature.
+
+The First Law of Thermodynamics is a statement of the conservation of energy. It states that the total energy of an isolated system is constant; energy can be transformed from one form to another, but neither created nor destroyed. Mathematically: ΔU = Q - W, where ΔU is the change in internal energy, Q is heat added to the system, and W is work done by the system.
+
+The Second Law of Thermodynamics states that the entropy of an isolated system always increases over time. Entropy is a measure of the disorder or randomness of a system. This law implies that heat naturally flows from hotter bodies to colder ones.
+
+The Third Law of Thermodynamics states that as the temperature of a system approaches absolute zero, the entropy of the system approaches a minimum value (zero for a perfect crystal). Absolute zero is 0 Kelvin or -273.15°C.
+
+Unit 3: Waves and Optics
+
+A wave is a disturbance that propagates through space and time, transferring energy from one point to another. There are two main types: transverse waves, where displacement is perpendicular to the direction of propagation, and longitudinal waves, where displacement is parallel.
+
+The speed of a wave is related to its frequency and wavelength by the formula: v = fλ, where v is the wave speed, f is the frequency, and λ (lambda) is the wavelength.
+
+The principle of superposition states that when two or more waves overlap, the resultant displacement at any point is the vector sum of the displacements of the individual waves.
+
+Refraction is the bending of light as it passes from one medium to another due to a change in speed. Snell's Law describes refraction: n₁ sin θ₁ = n₂ sin θ₂, where n is the refractive index and θ is the angle measured from the normal.
+
+Total Internal Reflection occurs when light travels from a denser medium to a less dense medium and the angle of incidence exceeds the critical angle. This principle is the basis of optical fiber communication.
+
+Key formula: The refractive index n = c/v, where c is the speed of light in vacuum and v is the speed of light in the medium.
+
+Important concept: The Doppler Effect is the change in frequency of a wave for an observer moving relative to its source. When the source and observer approach each other, the observed frequency increases; when they move apart, the observed frequency decreases.

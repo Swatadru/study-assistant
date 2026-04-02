@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% block title %}Home – AI Study Assistant{% endblock %}
+{% block nav_home %}active{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="hero-badge">🔒 Closed-Book AI System</div>
+  <h1 class="hero-title">Syllabus-Based<br /><span class="gradient-text">AI Study Assistant</span></h1>
+  <p class="hero-subtitle">
+    Upload your notes. Ask any doubt. Get answers <em>strictly</em> from what you studied —
+    no internet, no hallucinations, just your own content.
+  </p>
+  <div class="hero-actions">
+    <a href="/upload" class="btn btn-primary">Upload Notes</a>
+    <a href="/doubt" class="btn btn-outline">Ask a Doubt</a>
+  </div>
+</section>
+
+<!-- Feature cards -->
+<section class="features">
+  <div class="feature-card" onclick="location.href='/upload'">
+    <div class="feature-icon">📤</div>
+    <h2>Upload Notes</h2>
+    <p>Import your PDF or text files. The system extracts and indexes every word.</p>
+  </div>
+  <div class="feature-card" onclick="location.href='/doubt'">
+    <div class="feature-icon">💬</div>
+    <h2>Doubt Solver</h2>
+    <p>Ask any question. Answers come <strong>only</strong> from your uploaded notes using TF-IDF search.</p>
+  </div>
+  <div class="feature-card" onclick="location.href='/revision'">
+    <div class="feature-icon">⚡</div>
+    <h2>Quick Revision</h2>
+    <p>Get key points, definitions, and important concepts extracted automatically.</p>
+  </div>
+  <div class="feature-card" onclick="location.href='/questions'">
+    <div class="feature-icon">📝</div>
+    <h2>Question Generator</h2>
+    <p>Auto-generate 2-mark, 5-mark, and 10-mark exam questions from your notes.</p>
+  </div>
+  <div class="feature-card" onclick="location.href='/quiz'">
+    <div class="feature-icon">🎯</div>
+    <h2>Quiz Mode</h2>
+    <p>Test yourself with MCQs generated entirely from your uploaded study material.</p>
+  </div>
+  <div class="feature-card stat-card" id="stat-card">
+    <div class="feature-icon">📊</div>
+    <h2>Notes Status</h2>
+    <p id="notes-stat">Loading…</p>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  fetch('/api/notes')
+    .then(r => r.json())
+    .then(data => {
+      const el = document.getElementById('notes-stat');
+      if (data.length === 0) {
+        el.innerHTML = 'No notes uploaded yet.<br/><a href="/upload" style="color:var(--accent)">Upload now →</a>';
+      } else {
+        el.innerHTML = `<strong>${data.length}</strong> note file${data.length > 1 ? 's' : ''} indexed.<br/>System is ready!`;
+      }
+    })
+    .catch(() => {
+      document.getElementById('notes-stat').textContent = 'Could not reach server.';
+    });
+</script>
+{% endblock %}

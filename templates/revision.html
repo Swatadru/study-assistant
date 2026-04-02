@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Quick Revision – AI Study Assistant{% endblock %}
+{% block nav_revision %}active{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h1>⚡ Quick Revision</h1>
+  <p>Instantly extract the most important content from your uploaded notes.</p>
+</div>
+
+<div class="card" style="text-align:center;">
+  <button id="rev-btn" class="btn btn-primary" onclick="loadRevision()">🔍 Extract Revision Content</button>
+  <div id="rev-loader" style="display:none;" class="loader-wrap">
+    <div class="loader"></div><span>Analysing notes…</span>
+  </div>
+</div>
+
+<div id="revision-content" style="display:none;">
+  <!-- Key Points -->
+  <div class="card rev-section">
+    <h2><span class="rev-icon">🔑</span> Key Points</h2>
+    <ul id="key-points-list" class="rev-list"></ul>
+  </div>
+
+  <!-- Definitions -->
+  <div class="card rev-section">
+    <h2><span class="rev-icon">📖</span> Definitions</h2>
+    <ul id="definitions-list" class="rev-list def-list"></ul>
+  </div>
+
+  <!-- Important Concepts -->
+  <div class="card rev-section">
+    <h2><span class="rev-icon">💡</span> Important Concepts</h2>
+    <ul id="concepts-list" class="rev-list"></ul>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/revision.js"></script>
+{% endblock %}

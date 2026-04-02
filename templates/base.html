@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Syllabus-Based AI Study Assistant – a closed-book AI that answers doubts, generates questions, and quizzes you from your own notes." />
+  <title>{% block title %}AI Study Assistant{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+
+<body>
+  <!-- Animated gradient background orbs -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <!-- Sidebar Navigation -->
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <span class="logo-icon">🎓</span>
+      <span class="logo-text">StudyAI</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="/" class="nav-link {% block nav_home %}{% endblock %}"><span
+            class="nav-icon">🏠</span><span>Home</span></a></li>
+      <li><a href="/upload" class="nav-link {% block nav_upload %}{% endblock %}"><span
+            class="nav-icon">📤</span><span>Upload Notes</span></a></li>
+      <li><a href="/doubt" class="nav-link {% block nav_doubt %}{% endblock %}"><span
+            class="nav-icon">💬</span><span>Ask Doubt</span></a></li>
+      <li><a href="/revision" class="nav-link {% block nav_revision %}{% endblock %}"><span
+            class="nav-icon">⚡</span><span>Quick Revision</span></a></li>
+      <li><a href="/questions" class="nav-link {% block nav_questions %}{% endblock %}"><span
+            class="nav-icon">📝</span><span>Generate Questions</span></a></li>
+      <li><a href="/quiz" class="nav-link {% block nav_quiz %}{% endblock %}"><span class="nav-icon">🎯</span><span>Quiz
+            Mode</span></a></li>
+    </ul>
+    <div class="sidebar-footer">Closed-Book AI 🔒</div>
+  </nav>
+
+  <!-- Mobile hamburger -->
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">&#9776;</button>
+
+  <!-- Main content -->
+  <main class="main-content">
+    {% block content %}{% endblock %}
+  </main>
+
+  <script src="/static/js/main.js"></script>
+  {% block scripts %}{% endblock %}
+</body>
+
+</html>

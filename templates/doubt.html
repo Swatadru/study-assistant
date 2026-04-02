@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Ask Doubt – AI Study Assistant{% endblock %}
+{% block nav_doubt %}active{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h1>💬 Ask a Doubt</h1>
+  <p>Ask anything — answers come <strong>strictly</strong> from your uploaded notes.</p>
+</div>
+
+<div class="card chat-card">
+  <div class="chat-messages" id="chat-messages">
+    <div class="chat-msg bot-msg">
+      <span class="chat-avatar">🤖</span>
+      <div class="chat-bubble">
+        Hello! I'm your note-restricted assistant. Ask me anything from your uploaded syllabus, and I'll find the answer
+        — or tell you it's not in your notes.<br />
+        <small style="opacity:.7;">Remember: I only know what you've uploaded.</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="chat-input-row">
+    <input type="text" id="doubt-input" class="chat-input" placeholder="e.g. What is the law of thermodynamics?" />
+    <button id="doubt-send" class="btn btn-primary" onclick="sendDoubt()">Send ↵</button>
+  </div>
+</div>
+
+<div id="doubt-history" class="card" style="margin-top:1.5rem;display:none;">
+  <h2 style="margin-bottom:.5rem;">History</h2>
+  <ul id="history-list" style="list-style:none;padding:0;"></ul>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="/static/js/doubt.js"></script>
+{% endblock %}
